@@ -4,7 +4,7 @@
 
 ## 전체 현황
 
-![69%](https://progress-bar.xyz/49/?scale=71&title=progress&width=500&color=babaca&suffix=/71)
+![70%](https://progress-bar.xyz/50/?scale=71&title=progress&width=500&color=babaca&suffix=/71)
 
 | 장 | 진행 |
 | :-- | :-- |
@@ -18,7 +18,7 @@
 | [10장 그래프 이론](#10%EC%9E%A5-%EA%B7%B8%EB%9E%98%ED%94%84-%EC%9D%B4%EB%A1%A0) | ![100%](https://progress-bar.xyz/3/?scale=3&title=progress&width=300&color=babaca&suffix=/3) |
 | [11장 그리디 문제](#11%EC%9E%A5-%EA%B7%B8%EB%A6%AC%EB%94%94-%EB%AC%B8%EC%A0%9C) | ![100%](https://progress-bar.xyz/6/?scale=6&title=progress&width=300&color=babaca&suffix=/6) |
 | [12장 구현 문제](#12%EC%9E%A5-%EA%B5%AC%ED%98%84-%EB%AC%B8%EC%A0%9C) | ![100%](https://progress-bar.xyz/8/?scale=8&title=progress&width=300&color=babaca&suffix=/8) |
-| [13장 DFS/BFS 문제](#13%EC%9E%A5-dfsbfs-%EB%AC%B8%EC%A0%9C) | ![87%](https://progress-bar.xyz/7/?scale=8&title=progress&width=300&color=babaca&suffix=/8) |
+| [13장 DFS/BFS 문제](#13%EC%9E%A5-dfsbfs-%EB%AC%B8%EC%A0%9C) | ![100%](https://progress-bar.xyz/8/?scale=8&title=progress&width=300&color=babaca&suffix=/8) |
 | [14장 정렬 문제](#14%EC%9E%A5-%EC%A0%95%EB%A0%AC-%EB%AC%B8%EC%A0%9C) | ![50%](https://progress-bar.xyz/2/?scale=4&title=progress&width=300&color=babaca&suffix=/4) |
 | [15장 이진 탐색 문제](#15%EC%9E%A5-%EC%9D%B4%EC%A7%84-%ED%83%90%EC%83%89-%EB%AC%B8%EC%A0%9C) | ![0%](https://progress-bar.xyz/0/?scale=4&title=progress&width=300&color=babaca&suffix=/4) |
 | [16장 다이나믹 프로그래밍 문제](#16%EC%9E%A5-%EB%8B%A4%EC%9D%B4%EB%82%98%EB%AF%B9-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D-%EB%AC%B8%EC%A0%9C) | ![50%](https://progress-bar.xyz/3/?scale=6&title=progress&width=300&color=babaca&suffix=/6) |
@@ -135,7 +135,7 @@
 
 ## 13장 DFS/BFS 문제
 
-![87%](https://progress-bar.xyz/7/?scale=8&title=progress&width=500&color=babaca&suffix=/8)
+![100%](https://progress-bar.xyz/8/?scale=8&title=progress&width=500&color=babaca&suffix=/8)
 
 | 번호 | 문제 제목 | 출처 | 상태 | 정답 코드 |
 | :--: | :-- | :--: | :--: | :--: |
@@ -146,7 +146,7 @@
 | 13-5 | [연산자 끼워 넣기](https://www.acmicpc.net/problem/14888) | 삼성전자 SW 역량테스트 | ✅ | [정답 코드](13%EC%9E%A5%20DFSBFS%20%EB%AC%B8%EC%A0%9C/13-5.%20%EC%97%B0%EC%82%B0%EC%9E%90%20%EB%81%BC%EC%9B%8C%20%EB%84%A3%EA%B8%B0/%EC%97%B0%EC%82%B0%EC%9E%90%20%EB%81%BC%EC%9B%8C%20%EB%84%A3%EA%B8%B0.py) |
 | 13-6 | [감시 피하기](https://www.acmicpc.net/problem/18428) | 핵심 유형 | ✅ | [정답 코드](13%EC%9E%A5%20DFSBFS%20%EB%AC%B8%EC%A0%9C/13-6.%20%EA%B0%90%EC%8B%9C%20%ED%94%BC%ED%95%98%EA%B8%B0/%EA%B0%90%EC%8B%9C%20%ED%94%BC%ED%95%98%EA%B8%B0.py) |
 | 13-7 | [인구 이동](https://www.acmicpc.net/problem/16234) | 삼성전자 SW 역량테스트 | ✅ | [정답 코드](13%EC%9E%A5%20DFSBFS%20%EB%AC%B8%EC%A0%9C/13-7.%20%EC%9D%B8%EA%B5%AC%20%EC%9D%B4%EB%8F%99/%EC%9D%B8%EA%B5%AC%20%EC%9D%B4%EB%8F%99.py) |
-| 13-8 | [블록 이동하기](https://programmers.co.kr/learn/courses/30/lessons/60063) | 2020 카카오 신입 공채 1차 | | |
+| 13-8 | [블록 이동하기](https://programmers.co.kr/learn/courses/30/lessons/60063) | 2020 카카오 신입 공채 1차 | ✅ | [정답 코드](13%EC%9E%A5%20DFSBFS%20%EB%AC%B8%EC%A0%9C/13-8.%20%EB%B8%94%EB%A1%9D%20%EC%9D%B4%EB%8F%99%ED%95%98%EA%B8%B0/%EB%B8%94%EB%A1%9D%20%EC%9D%B4%EB%8F%99%ED%95%98%EA%B8%B0.py) |
 
 ## 14장 정렬 문제
 
