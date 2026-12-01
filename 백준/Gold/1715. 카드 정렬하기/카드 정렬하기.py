@@ -1,20 +1,21 @@
-from queue import PriorityQueue
+import heapq
+
+def solution(n, cards):
+    heapq.heapify(cards)
+    answer = 0
+
+    while len(cards) > 1:
+        a = heapq.heappop(cards)
+        b = heapq.heappop(cards)
+
+        c = a + b
+        answer += c
+        heapq.heappush(cards, c)
+
+    return answer
+
+
 n = int(input())
-pq = PriorityQueue()
+cards = [int(input()) for _ in range(n)]
 
-for _ in range(n):
-    date = int(input())
-    pq.put(date)
-
-data1 = 0
-data2 = 0
-answer = 0
-
-while pq.qsize() > 1:
-    data1 = pq.get()
-    data2 = pq.get()
-    temp = data1 + data2
-    answer += temp
-    pq.put(temp)
-
-print(answer)
+print(solution(n, cards))
