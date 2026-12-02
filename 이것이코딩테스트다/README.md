@@ -4,7 +4,7 @@
 
 ## 전체 현황
 
-![77%](https://progress-bar.xyz/55/?scale=71&title=progress&width=500&color=babaca&suffix=/71)
+![78%](https://progress-bar.xyz/56/?scale=71&title=progress&width=500&color=babaca&suffix=/71)
 
 | 장 | 진행 |
 | :-- | :-- |
@@ -20,7 +20,7 @@
 | [12장 구현 문제](#12%EC%9E%A5-%EA%B5%AC%ED%98%84-%EB%AC%B8%EC%A0%9C) | ![100%](https://progress-bar.xyz/8/?scale=8&title=progress&width=300&color=babaca&suffix=/8) |
 | [13장 DFS/BFS 문제](#13%EC%9E%A5-dfsbfs-%EB%AC%B8%EC%A0%9C) | ![100%](https://progress-bar.xyz/8/?scale=8&title=progress&width=300&color=babaca&suffix=/8) |
 | [14장 정렬 문제](#14%EC%9E%A5-%EC%A0%95%EB%A0%AC-%EB%AC%B8%EC%A0%9C) | ![100%](https://progress-bar.xyz/4/?scale=4&title=progress&width=300&color=babaca&suffix=/4) |
-| [15장 이진 탐색 문제](#15%EC%9E%A5-%EC%9D%B4%EC%A7%84-%ED%83%90%EC%83%89-%EB%AC%B8%EC%A0%9C) | ![75%](https://progress-bar.xyz/3/?scale=4&title=progress&width=300&color=babaca&suffix=/4) |
+| [15장 이진 탐색 문제](#15%EC%9E%A5-%EC%9D%B4%EC%A7%84-%ED%83%90%EC%83%89-%EB%AC%B8%EC%A0%9C) | ![100%](https://progress-bar.xyz/4/?scale=4&title=progress&width=300&color=babaca&suffix=/4) |
 | [16장 다이나믹 프로그래밍 문제](#16%EC%9E%A5-%EB%8B%A4%EC%9D%B4%EB%82%98%EB%AF%B9-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D-%EB%AC%B8%EC%A0%9C) | ![50%](https://progress-bar.xyz/3/?scale=6&title=progress&width=300&color=babaca&suffix=/6) |
 | [17장 최단 경로 문제](#17%EC%9E%A5-%EC%B5%9C%EB%8B%A8-%EA%B2%BD%EB%A1%9C-%EB%AC%B8%EC%A0%9C) | ![0%](https://progress-bar.xyz/0/?scale=4&title=progress&width=300&color=babaca&suffix=/4) |
 | [18장 그래프 이론 문제](#18%EC%9E%A5-%EA%B7%B8%EB%9E%98%ED%94%84-%EC%9D%B4%EB%A1%A0-%EB%AC%B8%EC%A0%9C) | ![0%](https://progress-bar.xyz/0/?scale=5&title=progress&width=300&color=babaca&suffix=/5) |
@@ -161,14 +161,14 @@
 
 ## 15장 이진 탐색 문제
 
-![75%](https://progress-bar.xyz/3/?scale=4&title=progress&width=500&color=babaca&suffix=/4)
+![100%](https://progress-bar.xyz/4/?scale=4&title=progress&width=500&color=babaca&suffix=/4)
 
 | 번호 | 문제 제목 | 출처 | 상태 | 정답 코드 |
 | :--: | :-- | :--: | :--: | :--: |
 | 15-1 | 정렬된 배열에서 특정 수의 개수 구하기 | Zoho 인터뷰 | ✅ | [정답 코드](15%EC%9E%A5%20%EC%9D%B4%EC%A7%84%20%ED%83%90%EC%83%89%20%EB%AC%B8%EC%A0%9C/15-1.%20%EC%A0%95%EB%A0%AC%EB%90%9C%20%EB%B0%B0%EC%97%B4%EC%97%90%EC%84%9C%20%ED%8A%B9%EC%A0%95%20%EC%88%98%EC%9D%98%20%EA%B0%9C%EC%88%98%20%EA%B5%AC%ED%95%98%EA%B8%B0/%EC%A0%95%EB%A0%AC%EB%90%9C%20%EB%B0%B0%EC%97%B4%EC%97%90%EC%84%9C%20%ED%8A%B9%EC%A0%95%20%EC%88%98%EC%9D%98%20%EA%B0%9C%EC%88%98%20%EA%B5%AC%ED%95%98%EA%B8%B0.py) |
 | 15-2 | 고정점 찾기 | Amazon 인터뷰 | ✅ | [정답 코드](15%EC%9E%A5%20%EC%9D%B4%EC%A7%84%20%ED%83%90%EC%83%89%20%EB%AC%B8%EC%A0%9C/15-2.%20%EA%B3%A0%EC%A0%95%EC%A0%90%20%EC%B0%BE%EA%B8%B0/%EA%B3%A0%EC%A0%95%EC%A0%90%20%EC%B0%BE%EA%B8%B0.py) |
 | 15-3 | [공유기 설치](https://www.acmicpc.net/problem/2110) | 핵심 유형 | ✅ | [정답 코드](15%EC%9E%A5%20%EC%9D%B4%EC%A7%84%20%ED%83%90%EC%83%89%20%EB%AC%B8%EC%A0%9C/15-3.%20%EA%B3%B5%EC%9C%A0%EA%B8%B0%20%EC%84%A4%EC%B9%98/%EA%B3%B5%EC%9C%A0%EA%B8%B0%20%EC%84%A4%EC%B9%98.py) |
-| 15-4 | [가사 검색](https://programmers.co.kr/learn/courses/30/lessons/60060) | 2020 카카오 신입 공채 1차 | | |
+| 15-4 | [가사 검색](https://programmers.co.kr/learn/courses/30/lessons/60060) | 2020 카카오 신입 공채 1차 | ✅ | [정답 코드](15%EC%9E%A5%20%EC%9D%B4%EC%A7%84%20%ED%83%90%EC%83%89%20%EB%AC%B8%EC%A0%9C/15-4.%20%EA%B0%80%EC%82%AC%20%EA%B2%80%EC%83%89/%EA%B0%80%EC%82%AC%20%EA%B2%80%EC%83%89.py) |
 
 ## 16장 다이나믹 프로그래밍 문제
 
