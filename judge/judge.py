@@ -24,7 +24,7 @@ STATUS_FILE = DATA / "status.json"
 #   repo   : 풀이를 커밋할 git 저장소 경로 (judge 폴더 기준 상대경로 또는 절대경로). "" 이면 GitHub 연동 안 함
 #   subdir : 저장소 안에서 풀이를 넣을 폴더
 #   push   : 커밋 후 push 여부
-CONFIG = {"repo": "../Algorithm", "subdir": "이것이코딩테스트다", "push": True, "port": 8000}
+CONFIG = {"repo": ".." if (ROOT.parent / ".git").exists() else "../Algorithm", "subdir": "이것이코딩테스트다", "push": True, "port": 8000}
 if (ROOT / "config.json").exists():
     CONFIG.update(json.loads((ROOT / "config.json").read_text(encoding="utf-8")))
 REPO = (ROOT / CONFIG["repo"]).resolve() if CONFIG.get("repo") else None
@@ -137,19 +137,17 @@ def bar(solved, total, title, width=500):
             f"&width={width}&color=babaca&suffix=/{total})")
 
 
-def write_progress_readme():
-    """GitHub의 이것이코딩테스트다/README.md: 전체·장별 진행바와 문제표 (푼 여부는 저장소 폴더 기준)"""
+def render_progress_readme(probs, out, include_judge_note):
     from urllib.parse import quote
-    probs = [m for m in core.list_problems() if m["testCount"]]
     chapters = {}
     for m in probs:
         chapters.setdefault(m["chapter"], []).append(m)
-    base = REPO / REPO_SUBDIR if REPO else LOCAL_SOLUTIONS
     solved_all = sum(1 for m in probs if solution_folder(m).exists())
-    lines = ["# 이것이 취업을 위한 코딩 테스트다 with 파이썬", "",
-             "> 나동빈 저, 한빛미디어 · 로컬 채점기(이코테 Judge)에서 모든 테스트를 통과하면 자동으로 커밋됩니다.", "",
-             "## 전체 현황", "", bar(solved_all, len(probs), "progress"), "",
-             "| 장 | 진행 |", "| :-- | :-- |"]
+    lines = ["# 이것이 취업을 위한 코딩 테스트다 with 파이썬", ""]
+    if include_judge_note:
+        lines += ["> 나동빈 저, 한빛미디어 · 로컬 채점기(이코테 Judge)에서 모든 테스트를 통과하면 자동으로 커밋됩니다.", ""]
+    lines += ["## 전체 현황", "", bar(solved_all, len(probs), "progress"), "",
+              "| 장 | 진행 |", "| :-- | :-- |"]
     for ch, ms in sorted(chapters.items()):
         name = f"{ch:02d}장 {ms[0]['chapterName']}"
         done = sum(1 for m in ms if solution_folder(m).exists())
@@ -163,14 +161,26 @@ def write_progress_readme():
             f = solution_folder(m)
             title = f"[{m['title']}]({m['link']})" if m.get("link") else m["title"]
             if f.exists():
-                code = f.relative_to(base).as_posix() + "/" + safe(m["title"]) + ".py"
+                code = f.relative_to(out.parent).as_posix() + "/" + safe(m["title"]) + ".py"
                 lines.append(f"| {m['id']} | {title} | {m.get('source') or '-'} | ✅ | [정답 코드]({quote(code)}) |")
             else:
                 lines.append(f"| {m['id']} | {title} | {m.get('source') or '-'} | | |")
+    return "\n".join(lines) + "\n"
+
+
+def write_progress_readmes():
+    probs = [m for m in core.list_problems() if m["testCount"]]
+    base = REPO / REPO_SUBDIR if REPO else LOCAL_SOLUTIONS
     out = base / "README.md"
     out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text("\n".join(lines) + "\n", encoding="utf-8")
-    return out.relative_to(REPO).as_posix() if REPO else None
+    out.write_text(render_progress_readme(probs, out, include_judge_note=True), encoding="utf-8")
+    if not REPO:
+        return []
+    root_readme = REPO / "README.md"
+    if out == root_readme:
+        return ["README.md"]
+    root_readme.write_text(render_progress_readme(probs, root_readme, include_judge_note=False), encoding="utf-8")
+    return ["README.md", out.relative_to(REPO).as_posix()]
 
 
 def git(*args):
@@ -200,18 +210,22 @@ def commit_solution(job, meta, code, time_ms, total):
                       f"### 제출 일자\n\n{today}\n\n"
                       f"> 「이것이 취업을 위한 코딩 테스트다 with 파이썬」(나동빈, 한빛미디어) 수록 문제\n")
             (folder / "README.md").write_text(readme, encoding="utf-8")
-            readme_rel = write_progress_readme()
+            readme_paths = write_progress_readmes()
             if not REPO:
                 job["git"] = {"state": "local", "msg": f"GitHub 저장소가 설정되지 않아 {folder} 에만 저장했습니다. (judge/config.json 의 repo)"}
                 return
             rel = folder.relative_to(REPO).as_posix()
-            git("add", "--", rel, readme_rel)
-            rc, out = git("diff", "--cached", "--quiet")
+            paths = [rel, *readme_paths]
+            rc, out = git("add", "--", *paths)
+            if rc != 0:
+                job["git"] = {"state": "error", "msg": "파일 추가 실패: " + out[-500:]}
+                return
+            rc, out = git("diff", "--cached", "--quiet", "--", *paths)
             if rc == 0:
                 job["git"] = {"state": "nochange", "msg": "이전에 커밋한 코드와 같아서 커밋하지 않았습니다."}
                 return
             msg = f"[이코테 {meta['id']}] Title: {meta['title']}, Time: {time_ms} ms -IcoteJudge"
-            rc, out = git("commit", "-m", msg, "--", rel, readme_rel)
+            rc, out = git("commit", "-m", msg, "--", *paths)
             if rc != 0:
                 job["git"] = {"state": "error", "msg": "커밋 실패: " + out[-500:]}
                 return
