@@ -19,7 +19,7 @@ def solution(n, c, houses):
                 if count >= c:
                     break
         
-        if count >= c:
+        if count == c:
             answer = mid
             left = mid + 1
         else:
