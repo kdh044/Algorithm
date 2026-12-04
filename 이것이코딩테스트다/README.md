@@ -4,7 +4,7 @@
 
 ## 전체 현황
 
-![84%](https://progress-bar.xyz/60/?scale=71&title=progress&width=500&color=babaca&suffix=/71)
+![85%](https://progress-bar.xyz/61/?scale=71&title=progress&width=500&color=babaca&suffix=/71)
 
 | 장 | 진행 |
 | :-- | :-- |
@@ -22,7 +22,7 @@
 | [14장 정렬 문제](#14%EC%9E%A5-%EC%A0%95%EB%A0%AC-%EB%AC%B8%EC%A0%9C) | ![100%](https://progress-bar.xyz/4/?scale=4&title=progress&width=300&color=babaca&suffix=/4) |
 | [15장 이진 탐색 문제](#15%EC%9E%A5-%EC%9D%B4%EC%A7%84-%ED%83%90%EC%83%89-%EB%AC%B8%EC%A0%9C) | ![100%](https://progress-bar.xyz/4/?scale=4&title=progress&width=300&color=babaca&suffix=/4) |
 | [16장 다이나믹 프로그래밍 문제](#16%EC%9E%A5-%EB%8B%A4%EC%9D%B4%EB%82%98%EB%AF%B9-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D-%EB%AC%B8%EC%A0%9C) | ![100%](https://progress-bar.xyz/6/?scale=6&title=progress&width=300&color=babaca&suffix=/6) |
-| [17장 최단 경로 문제](#17%EC%9E%A5-%EC%B5%9C%EB%8B%A8-%EA%B2%BD%EB%A1%9C-%EB%AC%B8%EC%A0%9C) | ![25%](https://progress-bar.xyz/1/?scale=4&title=progress&width=300&color=babaca&suffix=/4) |
+| [17장 최단 경로 문제](#17%EC%9E%A5-%EC%B5%9C%EB%8B%A8-%EA%B2%BD%EB%A1%9C-%EB%AC%B8%EC%A0%9C) | ![50%](https://progress-bar.xyz/2/?scale=4&title=progress&width=300&color=babaca&suffix=/4) |
 | [18장 그래프 이론 문제](#18%EC%9E%A5-%EA%B7%B8%EB%9E%98%ED%94%84-%EC%9D%B4%EB%A1%A0-%EB%AC%B8%EC%A0%9C) | ![0%](https://progress-bar.xyz/0/?scale=5&title=progress&width=300&color=babaca&suffix=/5) |
 | [19장 2020년 상반기 삼성전자 기출문제](#19%EC%9E%A5-2020%EB%85%84-%EC%83%81%EB%B0%98%EA%B8%B0-%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-%EA%B8%B0%EC%B6%9C%EB%AC%B8%EC%A0%9C) | ![0%](https://progress-bar.xyz/0/?scale=3&title=progress&width=300&color=babaca&suffix=/3) |
 
@@ -185,12 +185,12 @@
 
 ## 17장 최단 경로 문제
 
-![25%](https://progress-bar.xyz/1/?scale=4&title=progress&width=500&color=babaca&suffix=/4)
+![50%](https://progress-bar.xyz/2/?scale=4&title=progress&width=500&color=babaca&suffix=/4)
 
 | 번호 | 문제 제목 | 출처 | 상태 | 정답 코드 |
 | :--: | :-- | :--: | :--: | :--: |
 | 17-1 | [플로이드](https://www.acmicpc.net/problem/11404) | 핵심 유형 | ✅ | [정답 코드](17%EC%9E%A5%20%EC%B5%9C%EB%8B%A8%20%EA%B2%BD%EB%A1%9C%20%EB%AC%B8%EC%A0%9C/17-1.%20%ED%94%8C%EB%A1%9C%EC%9D%B4%EB%93%9C/%ED%94%8C%EB%A1%9C%EC%9D%B4%EB%93%9C.py) |
-| 17-2 | 정확한 순위 | K 대회 | | |
+| 17-2 | 정확한 순위 | K 대회 | ✅ | [정답 코드](17%EC%9E%A5%20%EC%B5%9C%EB%8B%A8%20%EA%B2%BD%EB%A1%9C%20%EB%AC%B8%EC%A0%9C/17-2.%20%EC%A0%95%ED%99%95%ED%95%9C%20%EC%88%9C%EC%9C%84/%EC%A0%95%ED%99%95%ED%95%9C%20%EC%88%9C%EC%9C%84.py) |
 | 17-3 | 화성 탐사 | ACM-ICPC | | |
 | 17-4 | 숨바꼭질 | USACO | | |
 
