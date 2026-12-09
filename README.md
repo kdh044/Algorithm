@@ -2,7 +2,7 @@
 
 ## 전체 현황
 
-![88%](https://progress-bar.xyz/63/?scale=71&title=progress&width=500&color=babaca&suffix=/71)
+![90%](https://progress-bar.xyz/64/?scale=71&title=progress&width=500&color=babaca&suffix=/71)
 
 | 장 | 진행 |
 | :-- | :-- |
@@ -21,7 +21,7 @@
 | [15장 이진 탐색 문제](#15%EC%9E%A5-%EC%9D%B4%EC%A7%84-%ED%83%90%EC%83%89-%EB%AC%B8%EC%A0%9C) | ![100%](https://progress-bar.xyz/4/?scale=4&title=progress&width=300&color=babaca&suffix=/4) |
 | [16장 다이나믹 프로그래밍 문제](#16%EC%9E%A5-%EB%8B%A4%EC%9D%B4%EB%82%98%EB%AF%B9-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D-%EB%AC%B8%EC%A0%9C) | ![100%](https://progress-bar.xyz/6/?scale=6&title=progress&width=300&color=babaca&suffix=/6) |
 | [17장 최단 경로 문제](#17%EC%9E%A5-%EC%B5%9C%EB%8B%A8-%EA%B2%BD%EB%A1%9C-%EB%AC%B8%EC%A0%9C) | ![100%](https://progress-bar.xyz/4/?scale=4&title=progress&width=300&color=babaca&suffix=/4) |
-| [18장 그래프 이론 문제](#18%EC%9E%A5-%EA%B7%B8%EB%9E%98%ED%94%84-%EC%9D%B4%EB%A1%A0-%EB%AC%B8%EC%A0%9C) | ![0%](https://progress-bar.xyz/0/?scale=5&title=progress&width=300&color=babaca&suffix=/5) |
+| [18장 그래프 이론 문제](#18%EC%9E%A5-%EA%B7%B8%EB%9E%98%ED%94%84-%EC%9D%B4%EB%A1%A0-%EB%AC%B8%EC%A0%9C) | ![20%](https://progress-bar.xyz/1/?scale=5&title=progress&width=300&color=babaca&suffix=/5) |
 | [19장 2020년 상반기 삼성전자 기출문제](#19%EC%9E%A5-2020%EB%85%84-%EC%83%81%EB%B0%98%EA%B8%B0-%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-%EA%B8%B0%EC%B6%9C%EB%AC%B8%EC%A0%9C) | ![0%](https://progress-bar.xyz/0/?scale=3&title=progress&width=300&color=babaca&suffix=/3) |
 
 ## 03장 그리디
@@ -194,11 +194,11 @@
 
 ## 18장 그래프 이론 문제
 
-![0%](https://progress-bar.xyz/0/?scale=5&title=progress&width=500&color=babaca&suffix=/5)
+![20%](https://progress-bar.xyz/1/?scale=5&title=progress&width=500&color=babaca&suffix=/5)
 
 | 번호 | 문제 제목 | 출처 | 상태 | 정답 코드 |
 | :--: | :-- | :--: | :--: | :--: |
-| 18-1 | 여행 계획 | 핵심 유형 | | |
+| 18-1 | 여행 계획 | 핵심 유형 | ✅ | [정답 코드](%EC%9D%B4%EA%B2%83%EC%9D%B4%EC%BD%94%EB%94%A9%ED%85%8C%EC%8A%A4%ED%8A%B8%EB%8B%A4/18%EC%9E%A5%20%EA%B7%B8%EB%9E%98%ED%94%84%20%EC%9D%B4%EB%A1%A0%20%EB%AC%B8%EC%A0%9C/18-1.%20%EC%97%AC%ED%96%89%20%EA%B3%84%ED%9A%8D/%EC%97%AC%ED%96%89%20%EA%B3%84%ED%9A%8D.py) |
 | 18-2 | 탑승구 | CCC | | |
 | 18-3 | 어두운 길 | University of Ulm Local Contest | | |
 | 18-4 | [행성 터널](https://www.acmicpc.net/problem/2887) | COCI | | |
